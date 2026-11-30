@@ -1,5 +1,91 @@
 [
   {
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "url": "http://arxiv.org/abs/2611.37955v1",
+    "arxiv_id": "2611.37955v1",
+    "authors": [
+      "Anqi Li",
+      "Yijia Weng",
+      "Yang You",
+      "Yining Hong",
+      "Leonidas Guibas"
+    ],
+    "published": "2026-11-27T18:59:52+00:00",
+    "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance."
+  },
+  {
+    "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+    "url": "http://arxiv.org/abs/2611.37954v1",
+    "arxiv_id": "2611.37954v1",
+    "authors": [
+      "Jacob Lin",
+      "Simon Weber",
+      "Ronald Clark"
+    ],
+    "published": "2026-11-27T18:59:48+00:00",
+    "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task of full-surface 3D point-track forecasting: predicting the future 3D tracks of every point on an object's surface, seen and unseen, from a short history of frames. These tracks cover the whole object, so they can be expressed in an object-centric canonical space. To leverage this, we present TrackCast, a flow-matching diffusion transformer that takes the tracks reconstructed from the context frames and forecasts every track jointly in the canonical space, which captures the object's deformation, and in world space, which captures its global motion. It can be conditioned on how much the object moves in world space and deforms in canonical space. Since no real-world dataset provides such tracks for training, we build an automatic pipeline that extracts them from in-the-wild videos, and release AiM-Track, over 7k full-surface track sequences of animals. On three animal datasets and on robotic manipulation of deformable objects, TrackCast forecasts deformation more accurately than state-of-the-art 3D forecasters trained on the same full-surface tracks."
+  },
+  {
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2611.37948v1",
+    "arxiv_id": "2611.37948v1",
+    "authors": [
+      "Yaobo Liang",
+      "Lin Luo",
+      "Chengtang Yao",
+      "Zhenhua Liu",
+      "Xi Chen",
+      "Sicheng Xu",
+      "Xingyuming Liu",
+      "Qingwen Yang",
+      "Huizhi Liang",
+      "Lingyu Kong",
+      "Zili Lin",
+      "Huanshuo Dong",
+      "Zhiyan Zhang",
+      "Qixiu Li",
+      "ZhiYuan Feng",
+      "Yuchen Lin",
+      "Yizhong Zhang",
+      "Hao Chen",
+      "Lijun Sun",
+      "Chenren Xu",
+      "Ziqing GU",
+      "Xin Jin",
+      "Baining Guo",
+      "Jiaolong Yang"
+    ],
+    "published": "2026-11-27T18:59:03+00:00",
+    "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining."
+  },
+  {
+    "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+    "url": "http://arxiv.org/abs/2611.37946v1",
+    "arxiv_id": "2611.37946v1",
+    "authors": [
+      "Johannes Weidenfeller",
+      "Frano Raji\u010d",
+      "Dante Boeri",
+      "Sergey Prokudin",
+      "Siyu Tang"
+    ],
+    "published": "2026-11-27T18:59:01+00:00",
+    "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substantial errors remain in camera estimation and scene geometry. We introduce Jojo4D, a robust framework for reconstructing dynamic scenes from as few as two synchronized, uncalibrated cameras. Starting from feed-forward estimates, Jojo4D jointly refines camera intrinsics, poses, and sparse geometry through robust bundle adjustment on tracks built from dense matches. These tracks exploit complementary constraints: synchronized views constrain static and moving surfaces alike, while stationary points connect observations across time. With the refined cameras fixed, we triangulate reliable anchors and align feed-forward point maps to them, extending reconstruction into regions without reliable matches. To assess both camera recovery and dense reconstruction, we establish a unified benchmark under a common protocol across seven real and synthetic datasets with varying camera counts and motion. Jojo4D substantially reduces camera estimation errors and delivers higher average dense-reconstruction F1 scores than feed-forward and optimization-based baselines. Project page available at https://ethz-vlg.github.io/jojo4d/."
+  },
+  {
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "url": "http://arxiv.org/abs/2611.37943v1",
+    "arxiv_id": "2611.37943v1",
+    "authors": [
+      "Hai-Long Sun",
+      "Chenglei Wang",
+      "Jingdong Chen",
+      "Han Peng"
+    ],
+    "published": "2026-11-27T18:58:37+00:00",
+    "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, regressions, or inadequate verification. Outcome-level supervision provides limited feedback on which intermediate steps to reinforce and which to correct. In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization. Specifically, step-level evaluation provides dense progress feedback by rewarding newly passed functional and visual checks, penalizing regressions, and accounting for turn and token costs. Using this feedback, strategy evolution develops a self-evolving behavioral playbook without updating model parameters, retaining only revisions that improve validation performance. Strategy internalization supplies the evolved playbook as privileged input during SFT, followed by RL with dense step rewards and no playbook. At inference, the agent requires no additional strategy guidance. Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively. It also achieves state-of-the-art results among models below 500B parameters and even matches closed-source models."
+  },
+  {
     "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
     "url": "http://arxiv.org/abs/2611.34936v1",
     "arxiv_id": "2611.34936v1",
