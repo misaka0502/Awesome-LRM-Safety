@@ -1,5 +1,89 @@
 [
   {
+    "title": "Beyond Optimality: Hyperoptimal Strategies in Concurrent Games",
+    "url": "http://arxiv.org/abs/2611.39856v1",
+    "arxiv_id": "2611.39856v1",
+    "authors": [
+      "Ali Asadi",
+      "L\u00e9onard Brice",
+      "Thomas A. Henzinger"
+    ],
+    "published": "2026-11-29T16:46:41+00:00",
+    "summary": "We study the topology of optimality in concurrent games.   We consider two-player zero-sum concurrent games played on graphs, where the players' payoffs depend on the absorbing state that is reached---also called recursive games. In such games, it is known that the max-min value equals the min-max value: we simply call it value. Then, optimal strategies are defined as strategies that guarantee at least the value, whatever the opponent does.   We introduce hyperoptimal strategies, i.e., strategies that guarantee strictly more than the value---although the opponent may get arbitrarily close to it. The existence of a hyperoptimal strategy implies that the opponent has no optimal strategy, but we show that the converse is false.   We provide a characterisation of games where a hyperoptimal strategy exists, in two game classes: absorbing games, i.e. games with only one non-absorbing state, and negative recursive games, i.e. games where all rewards are non-positive---with safety games as a special case. We show that in both cases, when a hyperoptimal strategy exists, there is one obtained by a statewise private mixture of two optimal memoryless strategies: an independent private fair coin selects between the mixed actions they prescribe at each non-absorbing state at the beginning of the game. As an application, we show that deciding whether a strategy guarantees an expected payoff strictly larger than a given rational threshold is solvable in polynomial time for absorbing games. For negative recursive games, this problem belongs to $\\exists\\mathbb{R} \\subseteq \\mathsf{PSPACE}$ and is square-root-sum-hard, already for safety games."
+  },
+  {
+    "title": "Automated mapping of reaction phase diagrams in complex oxides",
+    "url": "http://arxiv.org/abs/2611.39849v1",
+    "arxiv_id": "2611.39849v1",
+    "authors": [
+      "Jianghao Jin",
+      "Jinlin Feng",
+      "Yidong Huang",
+      "Sheng Meng",
+      "Miao Liu"
+    ],
+    "published": "2026-11-29T16:38:31+00:00",
+    "summary": "Systematic, internally consistent experimental phase-diagram data are far less available for inorganic ionic compounds than for alloys, despite the central role of phase selection in the synthesis of functional oxides. Here we develop an automated laboratory platform that maps reaction phase diagrams under a fixed reaction time, combining parallel robotic synthesis with iterative phase-boundary refinement. Each experiment requires an 8 h reaction, and parallel operation of multiple furnaces under continuous 24/7 robotic scheduling completes a pseudo-binary reaction phase diagram within a few days. We demonstrate the approach on the Mg-V-O and Ba-Mn-O systems along the MgO-V2O5 and BaO-MnO2 precursor sections. The Mg-V-O system reacts without measurable oxygen loss and shows diffusion-controlled phase evolution with sharp boundaries and well-defined polymorphic transformations, whereas the Ba-Mn-O system releases oxygen continuously and exhibits broad multiphase coexistence coupled to Mn valence evolution. These contrasting cases establish a protocol for constructing reaction phase diagrams and provide a basis for a standardized reaction phase-diagram database for inorganic compounds."
+  },
+  {
+    "title": "SoftCorr: Differentiable Local Correlation for Single-Frame Targetless LiDAR-Camera Calibration",
+    "url": "http://arxiv.org/abs/2611.39839v1",
+    "arxiv_id": "2611.39839v1",
+    "authors": [
+      "Yuhyun Kim",
+      "Junseong Park",
+      "Dong-Geol Choi"
+    ],
+    "published": "2026-11-29T16:33:26+00:00",
+    "summary": "Targetless LiDAR-camera calibration from one image and one sweep needs no target, no scene reconstruction, and no training on a dataset's recorded extrinsic. The strongest methods in this setting correlate monocular depth against projected LiDAR range inside image patches. On that fixed partition a point's whole contribution jumps whenever the pose carries it across a patch edge, so the objective is rough, is searched rather than descended, and the search fails as the initialisation worsens. We show that the roughness is a property of the partition, not of the statistic. A local correlation depends on its inputs only through six sufficient statistics per point, and SoftCorr accumulates those continuously, by bilinear splatting and a separable kernel, which places an estimable cell at every pixel and makes the objective differentiable almost everywhere. Calibration becomes descent. With one set of constants fixed on KITTI and carried unchanged to four benchmarks, SoftCorr converges on 365 of 400 single-frame KITTI calibrations against 238 for the closest released prior work re-run on identical frames, and on 310 against 121 from a 22.33-degree start. With the depth network pinned, a controlled decomposition attributes the largest share of the estimator's margin to the derivative itself: on the prior work's own disjoint layout, descending our objective already beats searching it by more than the field then adds. Code is available at https://github.com/yuhyun00/SoftCorr."
+  },
+  {
+    "title": "Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights",
+    "url": "http://arxiv.org/abs/2611.39838v1",
+    "arxiv_id": "2611.39838v1",
+    "authors": [
+      "Wei Chow",
+      "XiuYu Zhang",
+      "Yuxiang Wei",
+      "Bo Chen",
+      "Yingshuo Wang",
+      "Xian Sun",
+      "Yifei Dong",
+      "Xuan Zhang",
+      "Meng Chu",
+      "Pengyu Li",
+      "Xin Li",
+      "Dongyue Lu",
+      "Alan Liang",
+      "Ce Zhang",
+      "Feng Cheng",
+      "Jason Li",
+      "Lingdong Kong",
+      "Leigang Qu",
+      "Tat-Seng Chua"
+    ],
+    "published": "2026-11-29T16:31:49+00:00",
+    "summary": "On-policy distillation combines diffusion specialists into one student by supervising the student's own denoising trajectories. Yet its transfer mechanisms remain unclear. We study on-policy distillation across text-to-image generation, image editing, and multi-image composition through controlled comparisons and trajectory interventions. Transfer is selective, and neither teacher scores nor teacher resemblance consistently tracks student task gains. Sparse methods lead at equal training time whereas dense methods lead at equal condition exposure, with query count per trajectory explaining 83.0% of the equal-data lead. Early high-noise steps capture 80.2% of the final edit direction in image editing, whereas 5.75x wider late solver steps favor low-noise supervision in generation. Narrow single-route reinforcement learning without cross-route regularization increases teacher target scores by up to 28.2% yet reduces student held-out editing by up to 42.5%, whereas joint reinforcement learning preserves a broader task profile with online rewards. Grounded in these mechanisms, we propose PrefixOPD, an efficient on-policy distillation method that aligns supervision with task-specific trajectory dynamics. PrefixOPD pairs low-noise generation queries with step-1 prefix editing rollouts and initialization-referenced target extrapolation, skipping 81.8% of editing forwards while preserving the full-rollout stop-gradient update. Over full-rollout distillation, PrefixOPD reduces active training time by 44.5% while improving text-to-image generation by 3.7%, overall eight-route editing by 9.3%, and the three-route editing diagnostic suite by 15.5%, and outperforms equal-compute baselines by up to 17.4% across backbones and mixtures, surpassing equal-data extrapolation at nearly half the cost."
+  },
+  {
+    "title": "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation",
+    "url": "http://arxiv.org/abs/2611.39834v1",
+    "arxiv_id": "2611.39834v1",
+    "authors": [
+      "Lijun Guo",
+      "Haoyu Zhao",
+      "Xianda Guo",
+      "Chengwei Wu",
+      "Yetong Zeng",
+      "Chenglong Zhang",
+      "Qian Zhou",
+      "Zhongyu Li",
+      "Hua Zou"
+    ],
+    "published": "2026-11-29T16:28:43+00:00",
+    "summary": "Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial and temporal relationships. We present Flow2Act, a framework that uses geometrically grounded motion anticipation to condition action generation. Within a pretrained VLA, learnable future queries integrate current visual features with sparse observations from previous replanning steps. A frozen geometry teacher grounds the visual features via distillation, while paired 2D trajectories and relative-scale 3D displacement targets supervise the queries to anticipate where current scene anchors will move over the action horizon. The same query representations condition the native action generator through their layer-wise key-value states, providing a shared pathway for motion prediction and control. At deployment, Flow2Act uses only RGB observations, robot states, and decision history, without teacher networks and dense prediction heads. Evaluations across four pretrained VLA backbones and three simulation benchmarks show aggregate success gains over the corresponding base policies, complemented by experiments on six real-world manipulation tasks."
+  },
+  {
     "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
     "url": "http://arxiv.org/abs/2611.37955v1",
     "arxiv_id": "2611.37955v1",
