@@ -1,5 +1,72 @@
 [
   {
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "url": "http://arxiv.org/abs/2612.06316v1",
+    "arxiv_id": "2612.06316v1",
+    "authors": [
+      "Haodi Weng",
+      "Bohan Li",
+      "Tong Zhao",
+      "Dongcheng Luo",
+      "Zhenxin Diao",
+      "Xiwu Chen",
+      "Feiyang Tan",
+      "Hangning Zhou",
+      "Hao Zhao"
+    ],
+    "published": "2026-12-03T18:59:47+00:00",
+    "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models."
+  },
+  {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "url": "http://arxiv.org/abs/2612.06308v1",
+    "arxiv_id": "2612.06308v1",
+    "authors": [
+      "Ziyao Shangguan",
+      "Ann Song",
+      "Tesca Fitzgerald"
+    ],
+    "published": "2026-12-03T18:59:09+00:00",
+    "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks."
+  },
+  {
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "url": "http://arxiv.org/abs/2612.06306v1",
+    "arxiv_id": "2612.06306v1",
+    "authors": [
+      "Zuhao Liu",
+      "Tolga Birdal"
+    ],
+    "published": "2026-12-03T18:59:04+00:00",
+    "summary": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression. Our novel stochastic tempered geodesic projection unifies denoising and sampling. To zero-shot generalize to unseen hands, we train only a lightweight adapter using kinematic correspondences, requiring no target-hand interaction data. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control."
+  },
+  {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "url": "http://arxiv.org/abs/2612.06302v1",
+    "arxiv_id": "2612.06302v1",
+    "authors": [
+      "Maya Vishnevsky",
+      "Shelly Golan",
+      "Guy Ohayon",
+      "Daniel Cohen-Or",
+      "Or Patashnik"
+    ],
+    "published": "2026-12-03T18:58:47+00:00",
+    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering."
+  },
+  {
+    "title": "Agentic Policies: A Tutorial",
+    "url": "http://arxiv.org/abs/2612.06301v1",
+    "arxiv_id": "2612.06301v1",
+    "authors": [
+      "Benjamin A. Christie",
+      "Simon Stepputtis",
+      "Dylan P. Losey"
+    ],
+    "published": "2026-12-03T18:58:38+00:00",
+    "summary": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. Instead, it uses its common-sense reasoning in a closed loop: it decides what to sense or how to move, observes the result, and decides again. This tutorial guides designers who want to build their own agentic policies. We first formalize an agentic policy and the loop it runs. We then identify what the designer must provide: the model, and a harness made of the tools, the prompt, and the runtime. Each component comes with step-by-step code for a minimal implementation on a simulated Push-T task, listed in the manuscript and provided online in interactive form, so readers can build and test their own agentic policy. We then outline three central challenges for more complex agentic policies: (1) grounding the model in the physical world, (2) learning over time without retraining the model, and (3) improving the safety of these black-box systems. For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved. We conclude with next steps for designers, including an interactive website where they can apply agentic policies to simulated robot arms. The accompanying website is available at https://agenticpolicies.org."
+  },
+  {
     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
     "url": "http://arxiv.org/abs/2612.04362v1",
     "arxiv_id": "2612.04362v1",
