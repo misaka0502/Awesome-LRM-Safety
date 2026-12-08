@@ -1,5 +1,71 @@
 [
   {
+    "title": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
+    "url": "http://arxiv.org/abs/2612.09237v1",
+    "arxiv_id": "2612.09237v1",
+    "authors": [
+      "Yasin Hasanpoor",
+      "Hamidreza Jafarnejadsani"
+    ],
+    "published": "2026-12-05T23:15:53+00:00",
+    "summary": "Micro aerial vehicles (MAVs) are well suited to indoor inspection because they are small and agile. In GPS- denied indoor spaces, size, weight, and power limits make a single forward RGB camera an appealing sensor. This paper presents a layered navigation system that flies a small quadrotor to a commanded position through unknown clutter using only a monocular camera. Obstacle geometry and position are not given. Each image is turned into metric depth with a learned estimator inherited from Depth Anything V2, then reduced to five range readings. A learned policy proposes a velocity; a short memory, a motion-primitive scorer, and a control-barrier filter then keep the vehicle off obstacles. In simulation, the stack reaches the goal in 72.0% of cluttered flights, versus 28.3% for a policy trained on raw RGB images and 61.0% for a keep-out filter that treats camera ranges as exact (collision-free arrivals: 64.7% versus 17.0% and 52.7%)."
+  },
+  {
+    "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+    "url": "http://arxiv.org/abs/2612.09235v1",
+    "arxiv_id": "2612.09235v1",
+    "authors": [
+      "Muhammad Ibrahim",
+      "Atefeh Termehchi",
+      "Ekram Hossain"
+    ],
+    "published": "2026-12-05T23:14:17+00:00",
+    "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL framework for safe and communication-efficient region consensus, in which each agent independently implements a two-level decision-making architecture using only local observations. The upper-level policy selects sparse, time-varying communication links subject to a windowed algebraic-connectivity constraint, while the lower-level policy controls agent motion subject to a collision-avoidance constraint. We further prove that satisfaction of each agent's local connectivity condition implies the corresponding global connectivity bound. Robotarium and quadrotor experiments show that DHiDRL cuts total communication per successful consensus task by 22-37% relative to full communication, while maintaining and restoring windowed connectivity and lowering the safety-violation rate for larger teams."
+  },
+  {
+    "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+    "url": "http://arxiv.org/abs/2612.09232v1",
+    "arxiv_id": "2612.09232v1",
+    "authors": [
+      "Juhyun Jung",
+      "Hao Li",
+      "Max Du",
+      "Jaden Clark",
+      "Keunjae Kwak",
+      "Joshua Citron",
+      "Shuran Song",
+      "Mark Cutkosky"
+    ],
+    "published": "2026-12-05T23:02:53+00:00",
+    "summary": "Precise manipulation with a free-floating underwater vehicle needs a policy that decides where the end-effector should go and a controller that moves the vehicle there against currents and drag; prior work provides one or the other. We combine a UMI-style policy trained only on land demonstrations with an RL controller trained only in simulation, which tracks the policy's end-effector trajectories on a real ROV; neither uses in-water data. The simulator's drag model is a neural surrogate fitted to CFD simulations of our vehicle. We hypothesize that hydrodynamics can be confined to the low-level controller, so that a policy trained only on land transfers, and that tight tolerances under changing conditions need a drag model fitted to the vehicle. In preliminary peg-in-hole trials at 3 mm clearance with the same policy, the RL controller completes nearly every insertion in still water and remains the most successful under flow and with a changed peg mass. MPC comes close only in still water, and PID fails, as do RL controllers trained with generic drag models."
+  },
+  {
+    "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
+    "url": "http://arxiv.org/abs/2612.09227v1",
+    "arxiv_id": "2612.09227v1",
+    "authors": [
+      "Angela Hu",
+      "Shengyuan Lu"
+    ],
+    "published": "2026-12-05T22:50:46+00:00",
+    "summary": "Repairing machines in large fleets remains a challenge as hardware and software fail in various ways. Modern automated repair still relies largely on hand-written rules managed by central systems, requiring a new rule for each type of failure. Language-model agents attempt to address this challenge by diagnosing and repairing Linux machines directly, but often make confident mistakes and hallucinate. Moreover, they may take risky actions when given powerful tools, such as killing a process doing important work within the container. We designed FieldMedic, a machine programming system that runs on the machine it repairs. A fast model investigates with read-only tools and proposes commands to resolve the failure. A safety layer that shares no code with the agent examines each command and uses a deterministic risk assessor to rate it based on the machine's state. Low-risk commands run directly; medium-risk commands run only when a stronger model independently reviews the evidence and proposes the same command; high-risk commands are escalated to human engineers. On a benchmark of 37 incidents with 763 labeled decisions, the risk routing strategy made the fewest harmful decisions. With rules that rate a kill as low-risk only when there is evidence that the process is stuck, FieldMedic made no harmful decisions in 91\\% of runs on unseen incidents and successfully resolved 82\\% of them. Our comparisons of various strategies reveal that model confidence is a poor indicator of safety because it cannot distinguish harmful decisions from correct ones. Similarly, a second model reviewing the first model's proposals failed to catch any harmful ones. Safe repair must therefore rely on verifiable evidence from the machine itself."
+  },
+  {
+    "title": "StareToPair: Secure Group Pairing in Extended Reality Through Multimodal User Interactions",
+    "url": "http://arxiv.org/abs/2612.09218v1",
+    "arxiv_id": "2612.09218v1",
+    "authors": [
+      "Chandrika Mukherjee",
+      "Reham Mohamed Aburas",
+      "Habiba Farrukh",
+      "Abdullah Imran",
+      "Antonio Bianchi",
+      "Z. Berkay Celik"
+    ],
+    "published": "2026-12-05T22:22:25+00:00",
+    "summary": "In collaborative extended reality (XR) sessions, co-located users share sensitive content over a wireless network. The headsets meet ad hoc, with no pre-shared secrets or trust infrastructure, so a device cannot tell a participant from a bystander, and an adversary that joins the session can read or manipulate what the group shares. Existing pairing approaches either take longer with every added user or assume the adversary cannot both observe the out-of-band channel, such as a shown gesture or a spoken code, and control the network. We present StareToPair, a system that pairs an entire group of XR headsets at once using only their built-in sensors. One user designates the area where the group stands and performs a single hand gesture, and the others follow it with their eyes. Since an adversary can follow the same public gesture, StareToPair checks where the gaze comes from, not only whether it follows the gesture. Our key insight is that a user's gaze rays following the gesture trace back to that user's eyes, so StareToPair recovers each user's position from their gaze and delivers the group key only to devices whose position matches that of a group member. Because one public gesture serves all users, pairing time barely grows with group size. We evaluate StareToPair on HoloLens 2 with 32 participants. Four users pair simultaneously with 98.3% success in 10.7 s, and participants find StareToPair easy to use. We further evaluate StareToPair's localization accuracy, its pairing success across different users and random gestures, and its scalability to simulated groups of up to 11 users. StareToPair rejects every impersonation attempt by a co-located adversary with its own headset, and we formally verify its resilience to eavesdropping, replay, and impersonation. Our evaluation shows that StareToPair is a fast, scalable, and usable path to secure group collaboration in XR."
+  },
+  {
     "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
     "url": "http://arxiv.org/abs/2612.07985v1",
     "arxiv_id": "2612.07985v1",
