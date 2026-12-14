@@ -1,5 +1,88 @@
 [
   {
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "url": "http://arxiv.org/abs/2612.19038v1",
+    "arxiv_id": "2612.19038v1",
+    "authors": [
+      "Dingkang Liang",
+      "Sifan Tu",
+      "Yilin Zhao",
+      "Luofei Tan",
+      "Xin Zhou",
+      "Xianjin Wu",
+      "Yiran Guan",
+      "Xiang Bai"
+    ],
+    "published": "2026-12-11T18:59:59+00:00",
+    "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D."
+  },
+  {
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "url": "http://arxiv.org/abs/2612.19034v1",
+    "arxiv_id": "2612.19034v1",
+    "authors": [
+      "Sara Pieri",
+      "Paul Pacaud",
+      "Josef Sivic",
+      "Shizhe Chen",
+      "Cordelia Schmid"
+    ],
+    "published": "2026-12-11T18:59:41+00:00",
+    "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention."
+  },
+  {
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "url": "http://arxiv.org/abs/2612.19032v1",
+    "arxiv_id": "2612.19032v1",
+    "authors": [
+      "Juncheng Mu",
+      "Chengyu Bai",
+      "Longfei Li",
+      "Chenxiao Zhang",
+      "Youliang Zhang",
+      "Shaoting Qiao",
+      "Heyuan Yao",
+      "Hao Luo",
+      "Zhilong Zhang",
+      "Guanghao Li",
+      "Shanghang Zhang",
+      "Boyi Li",
+      "Huazhe Xu",
+      "Qian Wang"
+    ],
+    "published": "2026-12-11T18:59:17+00:00",
+    "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data."
+  },
+  {
+    "title": "Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma",
+    "url": "http://arxiv.org/abs/2612.19002v1",
+    "arxiv_id": "2612.19002v1",
+    "authors": [
+      "Samiha Karim Subah",
+      "Richa Bhattarai",
+      "Shiko Wanjiku Gachunga",
+      "Hugh Gladwin",
+      "Arif Mohaimin Sadri"
+    ],
+    "published": "2026-12-11T18:51:37+00:00",
+    "summary": "Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes. This study examines protective-action decision-making during major tornado events in Oklahoma using 109 semi-structured interviews with affected household members and small-business owners. Interview transcripts were analyzed using qualitative thematic analysis to identify key behavioral, social, and contextual factors. Guided by the Protective Action Decision Model (PADM), individual behavioral decision trees were constructed for each interview and subsequently synthesized into consolidated household and small-business decision trees to capture decision pathways from warning reception through post-disaster recovery. Findings reveal that warning delays, unexpected hazard timing, shelter accessibility, household responsibilities, and physical limitations influenced the timing and sequence of protective actions. Trust and community networks supported warning verification and resource sharing played a critical role as well. While households primarily prioritized immediate safety and sheltering, small-business owners faced additional challenges related to infrastructure disruptions, operational continuity, and financial recovery. By integrating qualitative thematic analysis with decision-tree modeling, this study provides an interpretable framework for understanding how behavioral and contextual factors interact across sequential protective-action decisions. The findings offer practical insights for improving risk communication, strengthening community-based support networks, and identifying critical intervention points to enhance household and small-business disaster preparedness, response, and recovery."
+  },
+  {
+    "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+    "url": "http://arxiv.org/abs/2612.19001v1",
+    "arxiv_id": "2612.19001v1",
+    "authors": [
+      "Rodrigo Da-Silva-Gomez",
+      "Javier Melero-Deza",
+      "Rafael Perez-Segui",
+      "Miguel Fernandez-Cortizas",
+      "Mart\u00edn Molina",
+      "Pascual Campoy"
+    ],
+    "published": "2026-12-11T18:50:37+00:00",
+    "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric constraint. Several recent systems still keep VIO alongside the gates, with its cost and blur sensitivity, while gate-only pipelines are limited by how precisely gates are detected and how fully their geometry is used. We present a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions. First, we introduce a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision. Second, we propose a multi-gate global Perspective-n-Point formulation that fuses the corners of all visible gates into a single, well-conditioned pose. Third, we develop a dual-state Kalman filter that compensates for perception latency and shields the flight controller from the abrupt corrections of sparse updates. On a public high-speed racing dataset, the system achieves decimetre-level accuracy, comparable to the strongest prior monocular approach but without a VIO front-end, whereas inertial and visual-inertial baselines drift by metres. A robustness study shows graceful degradation as detections worsen. Deployed onboard at the Abu Dhabi Autonomous Racing League (A2RL), the system ran in real time and completed full multi-lap races from qualifying to the finals."
+  },
+  {
     "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
     "url": "http://arxiv.org/abs/2612.17346v1",
     "arxiv_id": "2612.17346v1",
