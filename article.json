@@ -1,5 +1,71 @@
 [
   {
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.22962v1",
+    "arxiv_id": "2612.22962v1",
+    "authors": [
+      "Sangli Teng",
+      "Huixuan Cheng",
+      "Andy Yat Ho Liu",
+      "Qiayuan Liao",
+      "Koushil Sreenath"
+    ],
+    "published": "2026-12-14T18:59:51+00:00",
+    "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/"
+  },
+  {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "url": "http://arxiv.org/abs/2612.22959v1",
+    "arxiv_id": "2612.22959v1",
+    "authors": [
+      "Wenrui Bao",
+      "Anh Dao",
+      "Chetan Choudhary",
+      "Huanrui Yang",
+      "Di Wu",
+      "Yuzhang Shang"
+    ],
+    "published": "2026-12-14T18:59:36+00:00",
+    "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $\u03c0_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens."
+  },
+  {
+    "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+    "url": "http://arxiv.org/abs/2612.22954v1",
+    "arxiv_id": "2612.22954v1",
+    "authors": [
+      "Wenxuan Hu",
+      "Zhiguo Zeng"
+    ],
+    "published": "2026-12-14T18:59:19+00:00",
+    "summary": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning."
+  },
+  {
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "url": "http://arxiv.org/abs/2612.22953v1",
+    "arxiv_id": "2612.22953v1",
+    "authors": [
+      "Bihe Zhao",
+      "Xun Wang",
+      "Franziska Boenisch",
+      "Adam Dziedzic"
+    ],
+    "published": "2026-12-14T18:59:16+00:00",
+    "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents."
+  },
+  {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "url": "http://arxiv.org/abs/2612.22942v1",
+    "arxiv_id": "2612.22942v1",
+    "authors": [
+      "Jini Yang",
+      "Chenglin Cui",
+      "Seungryong Kim",
+      "Changjae Oh"
+    ],
+    "published": "2026-12-14T18:58:06+00:00",
+    "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success."
+  },
+  {
     "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
     "url": "http://arxiv.org/abs/2612.19038v1",
     "arxiv_id": "2612.19038v1",
