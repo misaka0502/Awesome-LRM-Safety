@@ -1,5 +1,86 @@
 [
   {
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "url": "http://arxiv.org/abs/2612.27229v1",
+    "arxiv_id": "2612.27229v1",
+    "authors": [
+      "Xiuyu Yang",
+      "Haoyu Zhen",
+      "Yuncong Yang",
+      "Junyi Cao",
+      "Xueyang Yu",
+      "Chuang Gan"
+    ],
+    "published": "2026-12-16T18:59:53+00:00",
+    "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/"
+  },
+  {
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "url": "http://arxiv.org/abs/2612.27228v1",
+    "arxiv_id": "2612.27228v1",
+    "authors": [
+      "Zhongxiao Cong",
+      "Alan Z. Song",
+      "Andrew Owens",
+      "Shubham Tulsiani"
+    ],
+    "published": "2026-12-16T18:59:37+00:00",
+    "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models."
+  },
+  {
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2612.27226v1",
+    "arxiv_id": "2612.27226v1",
+    "authors": [
+      "Tingyi Yang",
+      "Yinghua Zhou",
+      "Hao Gu",
+      "Hao Dong",
+      "Maulik Bhatt",
+      "Thang Vu",
+      "Charles Ochoa",
+      "Rowan McAllister",
+      "Igor Vasiljevic",
+      "Vitor Guizilini",
+      "Junjie Ye",
+      "Yue Wang"
+    ],
+    "published": "2026-12-16T18:59:31+00:00",
+    "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories."
+  },
+  {
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "url": "http://arxiv.org/abs/2612.27214v1",
+    "arxiv_id": "2612.27214v1",
+    "authors": [
+      "Mantas Mazeika",
+      "Addison J. Wu",
+      "Richard Ren",
+      "Matei Anghel",
+      "Zhengyang Shan",
+      "Kaijian Zou",
+      "Jaehyuk J. Lim",
+      "Long Phan",
+      "Dan Hendrycks"
+    ],
+    "published": "2026-12-16T18:58:06+00:00",
+    "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai."
+  },
+  {
+    "title": "kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation",
+    "url": "http://arxiv.org/abs/2612.27176v1",
+    "arxiv_id": "2612.27176v1",
+    "authors": [
+      "Philipp Hartmann",
+      "Felix St\u00f6rck",
+      "Jannick Strangh\u00f6ner",
+      "Barbara Hammer",
+      "Klaus Neumann"
+    ],
+    "published": "2026-12-16T18:46:59+00:00",
+    "summary": "Interpolating splines are used in many domains, from industrial robotics to boundary value problems. While higher degree splines are smoother and have more degrees of freedom, they are well known to be numerically unstable. We show, that the de facto standard for computing interpolating splines, B-spline collocation, can become inaccurate already at low spline degrees. Instead, we set up the linear system in knot-derivative (KD) coordinates, with the even-order derivatives at the knots as unknowns. This generalizes the classic formulation of cubic splines to arbitrary degree, arbitrary knots, and derivative boundary conditions (BC), and yields a banded system with bandwidth at most $3\\lfloor d/2\\rfloor + 1$. We further improve both formulations with iterative refinement (IR). On a large set of random problems, KD+IR is the most accurate method on most problems, ahead of SciPy, MatLab, and Maple. Our implementation is open source, available at github.com/Felix-St/kdsplines and via pip install kdsplines."
+  },
+  {
     "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
     "url": "http://arxiv.org/abs/2612.25144v1",
     "arxiv_id": "2612.25144v1",
